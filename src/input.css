@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+body{
+    font-family: 'Noto Sans', sans-serif;
+}
+
+
+
+@keyframes slideInFromTop {
+   
+    0% {
+        transform: translateY(+10px);
+        opacity: 0;
+    }
+    
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+
+
+.slide-in {
+
+    animation: slideInFromTop 0.8s ease-out forwards;
+}
+
+
+
+ .swiper-slide:hover .slide-content-wrapper {
+    bottom: 40px;
+    opacity: 1;
+  }
+
+  /* Pagination Green Color */
+  .swiper-pagination-bullet {
+    background-color: #22c55e !important; 
+    opacity: 0.7;
+  }
+
+  .swiper-pagination-bullet-active {
+    background-color: #16a34a !important; 
+    opacity: 1;
+  }
+
+  /* Swiper Button Style */
+  .swiper-button-prev::after,
+  .swiper-button-next::after {
+    font-size: 18px !important;
+  }
+
+
+
+
+
+
+  .swiper-button-next, .swiper-button-prev {
+    svg {
+        height: 100%;
+        object-fit: contain;
+        transform-origin: center;
+        width: 100%;
+        fill: currentColor;
+        pointer-events: none;
+        display: none;
+    }
+}
+
+   .scroll-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 100;
+        }

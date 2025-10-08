@@ -1,0 +1,1672 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./cdnlink/swiper-bundle.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="./output.css" rel="stylesheet">
+</head>
+
+<body>
+
+
+  <!-- subnav strat here -->
+  <header class="bg-white shadow border-b border-gray-200">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between p-3 space-y-3 md:space-y-0">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:space-x-3 text-center sm:text-left">
+          <a href="#_" class="relative px-5 py-2 font-medium text-white group inline-block mx-auto sm:mx-0">
+            <span
+              class="absolute inset-0 w-full h-full transition-all duration-400 ease-out transform translate-x-0 -skew-x-12 bg-green-500 group-hover:bg-green-700 group-hover:skew-x-12"></span>
+            <span
+              class="absolute inset-0 w-full h-full transition-all duration-400 ease-out transform skew-x-12 bg-green-700 group-hover:bg-green-500 group-hover:-skew-x-12"></span>
+            <span
+              class="absolute bottom-0 left-0 hidden w-10 h-20 transition-all duration-100 ease-out transform -translate-x-8 translate-y-10 bg-green-600 -rotate-12"></span>
+            <span
+              class="absolute bottom-0 right-0 hidden w-10 h-20 transition-all duration-100 ease-out transform translate-x-10 translate-y-8 bg-green-400 -rotate-12"></span>
+            <span class="relative text-md font-bold">আপডেট</span>
+          </a>
+          <p id="changingText" class="font-bold text-gray-800 text-sm mt-2 sm:mt-0 ml-5">
+            ছাত্র-ছাত্রীর মূল কারিগরি শিক্ষা অধিদপ্তরের ডুমরা কলেজ থেকে থাকতো।
+          </p>
+        </div>
+
+        <!-- Right: Info Section -->
+        <div
+          class="flex flex-col sm:flex-row items-center text-sm text-gray-600 divide-y sm:divide-y-0 sm:divide-x divide-gray-300 mt-3 md:mt-0">
+          <div class="px-3 py-1 sm:py-0 whitespace-nowrap">
+            <span class="font-semibold">ETIN No:</span>
+            <span class="font-bold text-gray-800 ml-1">121314</span>
+          </div>
+
+          <div class="px-3 py-1 sm:py-0 whitespace-nowrap">
+            <span class="font-semibold">School code:</span>
+            <span class="font-bold text-gray-800 ml-1">123456</span>
+          </div>
+
+          <div class="px-3 py-1 sm:py-0 whitespace-nowrap">
+            <span class="font-semibold">Reg. No:</span>
+            <span class="font-bold text-gray-800 ml-1">121314151617</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- subnav strat ends -->
+
+  <!-- Navbar -->
+  <section class=" bg-gray-100 py-7">
+    <nav class="sticky top-0 z-50">
+      <div class="max-w-7xl mx-auto px-3 py-3 flex items-center justify-between bg-white rounded-lg shadow-md">
+        <div class="flex items-center space-x-3">
+          <img src="images/logo.svg" alt="Logo">
+        </div>
+        <div class="md:hidden">
+          <button id="mobile-menu-btn" class="text-gray-800 focus:outline-none">
+            <i class="fas fa-bars text-2xl"></i>
+          </button>
+        </div>
+        <ul id="menu" class="hidden md:flex items-center space-x-2 text-gray-800 font-medium">
+          <li>
+            <a href="#"
+              class="bg-green-600 text-white px-3 py-2 rounded-full hover:bg-green-700 transition-all">মূলপাতা</a>
+          </li>
+          <li class="relative group">
+            <a href="#"
+              class="flex items-center space-x-1 px-3 py-2 rounded-full hover:bg-green-700 hover:text-white transition-all">
+              পরিচিতি <i class="fas fa-chevron-down text-sm text-"></i>
+            </a>
+            <ul
+              class="absolute hidden group-hover:block left-0 top-full mt-1 bg-white shadow-lg rounded-md py-2 w-44 opacity-0 scale-95 group-hover:opacity-100 group-hover:scale-100 transform transition-all duration-400 origin-top">
+              <li><a href="#" class="block px-3 py-2 hover:bg-green-600 hover:text-white transition">ইতিহাস</a></li>
+              <li><a href="#" class="block px-3 py-2 hover:bg-green-600 hover:text-white transition">উদ্দেশ্য</a></li>
+              <li><a href="#" class="block px-3 py-2 hover:bg-green-600 hover:text-white transition">প্রতিষ্ঠাতা</a>
+              </li>
+            </ul>
+          </li>
+          <li class="relative group">
+            <a href="#"
+              class="flex items-center space-x-1 px-3 py-2 rounded-full hover:bg-green-700 hover:text-white transition">
+              জনবল <i class="fas fa-chevron-down text-sm"></i>
+            </a>
+            <ul
+              class="absolute hidden group-hover:block left-0 top-full mt-1 bg-white shadow-lg rounded-md py-2 w-44 opacity-0 scale-95 group-hover:opacity-100 group-hover:scale-100 transform transition-all duration-400 origin-top">
+              <li><a href="#" class="block px-3 py-2 hover:bg-green-600 hover:text-white transition">শিক্ষকবৃন্দ</a>
+              </li>
+              <li><a href="#" class="block px-3 py-2 hover:bg-green-600 hover:text-white transition">কর্মচারীবৃন্দ</a>
+              </li>
+            </ul>
+          </li>
+          <li class="relative group">
+            <a href="#"
+              class="flex items-center space-x-1 px-3 py-2 rounded-full hover:bg-green-700 hover:text-white transition">
+              শিক্ষার্থী <i class="fas fa-chevron-down text-sm"></i>
+            </a>
+            <ul
+              class="absolute hidden group-hover:block left-0 top-full mt-1 bg-white shadow-lg rounded-md py-2 w-44 opacity-0 scale-95 group-hover:opacity-100 group-hover:scale-100 transform transition-all duration-400 origin-top">
+              <li><a href="#" class="block px-3 py-2 hover:bg-green-600 hover:text-white transition">নিয়মিত</a></li>
+              <li><a href="#" class="block px-3 py-2 hover:bg-green-600 hover:text-white transition">ছাত্রী</a></li>
+            </ul>
+          </li>
+          <li class="relative group">
+            <a href="#"
+              class="flex items-center space-x-1 px-3 py-2 rounded-full hover:bg-green-700 hover:text-white transition">
+              পরীক্ষার ফলাফল <i class="fas fa-chevron-down text-sm"></i>
+            </a>
+            <ul
+              class="absolute hidden group-hover:block left-0 top-full mt-1 bg-white shadow-lg rounded-md py-2 w-52 opacity-0 scale-95 group-hover:opacity-100 group-hover:scale-100 transform transition-all duration-400 origin-top">
+              <li><a href="#" class="block px-3 py-2 hover:bg-green-600 hover:text-white transition">পূর্ববর্তী
+                  ফলাফল</a></li>
+              <li><a href="#" class="block px-3 py-2 hover:bg-green-600 hover:text-white transition">বর্তমান ফলাফল</a>
+              </li>
+            </ul>
+          </li>
+
+          <li><a href="#" class="px-3 py-2 rounded-full hover:bg-green-700 hover:text-white transition">ছবির
+              গ্যালারী</a></li>
+          <li><a href="#" class="px-3 py-2 rounded-full hover:bg-green-700 hover:text-white transition">যোগাযোগ</a></li>
+        </ul>
+        <div class="hidden md:block">
+          <a href="#"
+            class="bg-green-500 text-white px-3 py-2 rounded-md flex items-center space-x-2 hover:bg-green-600 transition">
+            <i class="fas fa-sign-in-alt"></i>
+            <span>Login</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <ul id="mobile-menu" class="md:hidden hidden flex-col bg-white shadow-md w-full px-6 py-4 space-y-2">
+        <li><a href="#" class="block px-3 py-2 hover:bg-green-600 hover:text-white rounded-md">মূলপাতা</a></li>
+
+        <li>
+          <a href="#" class="flex justify-between items-center px-3 py-2 hover:bg-green-600 hover:text-white rounded-md"
+            onclick="toggleDropdown('intro')">
+            পরিচিতি <i class="fas fa-chevron-down"></i>
+          </a>
+          <ul id="intro" class="hidden flex-col bg-gray-50 rounded-md mt-1">
+            <li><a href="#" class="block px-3 py-2 hover:bg-green-600 hover:text-white rounded-md">ইতিহাস</a></li>
+            <li><a href="#" class="block px-3 py-2 hover:bg-green-600 hover:text-white rounded-md">উদ্দেশ্য</a></li>
+            <li><a href="#" class="block px-3 py-2 hover:bg-green-600 hover:text-white rounded-md">প্রতিষ্ঠাতা</a></li>
+          </ul>
+        </li>
+
+        <li>
+          <a href="#" class="flex justify-between items-center px-3 py-2 hover:bg-green-600 hover:text-white rounded-md"
+            onclick="toggleDropdown('staff')">
+            জনবল <i class="fas fa-chevron-down"></i>
+          </a>
+          <ul id="staff" class="hidden flex-col bg-gray-50 rounded-md mt-1">
+            <li><a href="#" class="block px-3 py-2 hover:bg-green-600 hover:text-white rounded-md">শিক্ষকবৃন্দ</a></li>
+            <li><a href="#" class="block px-3 py-2 hover:bg-green-600 hover:text-white rounded-md">কর্মচারীবৃন্দ</a>
+            </li>
+          </ul>
+        </li>
+
+        <li><a href="#" class="block px-3 py-2 hover:bg-green-600 hover:text-white rounded-md">শিক্ষার্থী</a></li>
+        <li><a href="#" class="block px-3 py-2 hover:bg-green-600 hover:text-white rounded-md">পরীক্ষার ফলাফল</a></li>
+        <li><a href="#" class="block px-3 py-2 hover:bg-green-600 hover:text-white rounded-md">ছবির গ্যালারী</a></li>
+        <li><a href="#" class="block px-3 py-2 hover:bg-green-600 hover:text-white rounded-md">যোগাযোগ</a></li>
+
+        <li><a href="#" class="block px-3 py-2 bg-green-500 text-white rounded-md hover:bg-green-600"><i
+              class="fas fa-sign-in-alt mr-1"></i>Login</a></li>
+      </ul>
+    </nav>
+
+    <section class="px-4">
+      <div
+        class="swiper mySwiper w-full max-w-7xl h-[400px] sm:h-[500px] mx-auto shadow-xl rounded-lg overflow-hidden relative mt-7">
+        <div class="swiper-wrapper">
+
+          <!-- Slide 1 -->
+          <div class="swiper-slide relative bg-cover bg-center"
+            style="background-image: url('images/slider-img-1.png');">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent z-10"></div>
+
+            <div class="absolute bottom-[-100px] left-0 right-0 z-20 p-6 sm:p-8 text-white text-center opacity-0 
+                    transition-all duration-700 ease-out slide-content-wrapper">
+              <p class="text-xl font-bold leading-tight">
+                স্বাগতম এক্সওয়াইজেড স্কুল এবং কলেজ এর পক্ষ থেকে!
+              </p>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="swiper-slide relative bg-cover bg-center"
+            style="background-image: url('images/slider-img-2.png');">
+            <div class="absolute inset-0 bg-gradient-to-t from-blue-900/70 to-transparent z-10"></div>
+
+            <div class="absolute bottom-[-100px] left-0 right-0 z-20 p-6 sm:p-8 text-white text-center opacity-0 
+                    transition-all duration-700 ease-out slide-content-wrapper">
+              <p class=" font-bold leading-tight">
+                A modern and responsive design.
+              </p>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="swiper-slide relative bg-cover bg-center"
+            style="background-image: url('images/slider-img-3.png');">
+            <div class="absolute inset-0 bg-gradient-to-t from-blue-900/70 to-transparent z-10"></div>
+
+            <div class="absolute bottom-[-100px] left-0 right-0 z-20 p-6 sm:p-8 text-white text-center opacity-0 
+                    transition-all duration-700 ease-out slide-content-wrapper">
+              <p class="font-bold leading-tight">
+                Learn more about our school.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Controls -->
+        <div class="absolute bottom-5 right-5 z-30 flex items-center gap-3">
+          <div
+            class="swiper-button-prev !static !text-white !w-10 !h-10 !rounded-lg bg-green-500 hover:bg-green-700 transition-all">
+            <i class="fa-solid fa-arrow-left-long"></i>
+          </div>
+          <div
+            class="swiper-button-next !static !text-white !w-10 !h-10 !rounded-lg bg-green-500 hover:bg-green-700 transition-all">
+            <i class="fa-solid fa-arrow-right-long"></i>
+          </div>
+        </div>
+        <div class="swiper-pagination absolute top-100 left-0 z-30"></div>
+      </div>
+    </section>
+
+
+    <!-- notice board section starts here -->
+
+    <div class="max-w-7xl mx-auto lg:py-16">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+        <div class="lg:col-span-2">
+          <div class="relative min-h-[450px] md:min-h-[500px]">
+            <div class="absolute inset-0 institution-bg bg-cover bg-center rounded-xl">
+              <div class="absolute inset-0  opacity-80 rounded-xl">
+                <img src="images/about-img.png" alt="">
+              </div>
+            </div>
+
+            <div
+              class="absolute right-0 top-1/4 w-full md:w-11/12 lg:w-4/5 xl:w-2/3 bg-white p-2 md:p-4 shadow-2xl rounded-xl transform translate-y-0 lg:-translate-y-10">
+              <h2 class="text-3xl font-bold mb-4 text-gray-900 py-2">
+                <span class="border-b-4 border-green-500"> প্রতিষ্ঠান সম্পর্কে</span>
+              </h2>
+              <p class="text-gray-700 font-bold mb-6 leading-relaxed text-sm">
+                এক্সওয়াইজেধ স্কুল এবং কলেজ এর অতীত গৌরবোজ্জ্বল বর্তমান প্রশংসনীয়। ২০২৩ ইংরেজীর ২০ শে জানুয়ারী
+                এক্সওয়াইজেধ স্কুল এবং কলেজ এর স্থানীয় ম্যাজিষ্ট্রেট অফিসের তৎকালীন প্রধান কারণিক মি: এক্সওয়াইজেধ কর্তৃক
+                প্রতিষ্ঠিত। তখন এটা এক্সওয়াইজেধ গভর্ণমেন্ট স্কুল নামে পরিচিত ছিল। ৯ জন বাংলাদেশী, ১ জন হিন্দু ও ৮ জন
+                মুসলমান বিদ্যোৎসাহী ব্যক্তির একটি কমিটির উপর এর পরিচালনার দায়িত্ব ন্যাস্ত ছিল। এদেশের অধিবাসীদের বাংলায়
+                শিক্ষায় শিক্ষিত করার জন্য এ বিদ্যালয় চালু করা হয়। ২০২৩ ইংরেজির ১ ই মে মি: এক্সওয়াইজেধ বিদ্যালয়ের প্রধান
+                শিক্ষক নিযুক্ত হন।
+              </p>
+              <button
+                class="px-5 py-2 text-white bg-green-600 hover:bg-green-700 rounded transition duration-200 shadow-md">
+                বিস্তারিত পড়ুন
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-1">
+          <div class="bg-white p-6 shadow-xl rounded-xl border border-gray-100">
+
+            <div class="flex items-center justify-center border-b pb-3 mb-4">
+              <span class="text-red-500 text-2xl mr-2">
+                <img src="images/mike.svg" alt="">
+              </span>
+              <h3 class="text-xl font-extrabold text-gray-800">
+                নোটিশ বোর্ড
+              </h3>
+            </div>
+
+            <div class="space-y-4">
+              <div class="flex items-start justify-between bg-gray-50 p-2 rounded-lg border border-gray-100 shadow-sm">
+                <div class="flex items-center gap-3">
+                  <span class="flex-shrink-0">
+                    <img src="images/info-2.svg" alt="Info">
+                  </span>
+                  <p class=" text-sm font-extrabold text-gray-900 leading-snug line-clamp-2">
+                    আগামীকাল মহান স্বাধীনতা দিবস উপলক্ষে স্কুল এবং কলেজ বন্ধ থাকবে।
+                  </p>
+                </div>
+                <a href="#"
+                  class="flex-shrink-0 text-sm font-bold text-green-800 bg-green-50 hover:bg-green-800 hover:text-white rounded-full py-1 px-3 transition duration-200 shadow-sm">
+                  বিস্তারিত
+                </a>
+              </div>
+
+
+              <div class="flex items-center justify-between bg-gray-50 p-2 rounded-lg border border-gray-100 shadow-sm">
+                <div class="flex items-center gap-3">
+                  <span class="flex-shrink-0">
+                    <img src="images/info-2.svg" alt="Info">
+                  </span>
+                  <p class=" text-sm font-extrabold text-gray-900 leading-snug line-clamp-2">
+                    আগামীকাল মহান স্বাধীনতা দিবস উপলক্ষে স্কুল এবং কলেজ বন্ধ থাকবে।
+                  </p>
+                </div>
+                <a href="#"
+                  class="flex-shrink-0 text-sm font-bold text-green-800 bg-green-50 hover:bg-green-800 hover:text-white rounded-full py-1 px-3 transition duration-200 shadow-sm">
+                  বিস্তারিত
+                </a>
+              </div>
+              <div class="flex items-center justify-between bg-gray-50 p-2 rounded-lg border border-gray-100 shadow-sm">
+                <div class="flex items-center  gap-3">
+                  <span class="flex-shrink-0">
+                    <img src="images/info-2.svg" alt="Info">
+                  </span>
+                  <p class=" text-sm font-extrabold text-gray-900 leading-snug line-clamp-2">
+                    আগামীকাল মহান স্বাধীনতা দিবস উপলক্ষে স্কুল এবং কলেজ বন্ধ থাকবে।
+                  </p>
+                </div>
+                <a href="#"
+                  class="flex-shrink-0 text-sm font-bold text-green-800 bg-green-50 hover:bg-green-800 hover:text-white rounded-full py-1 px-3 transition duration-200 shadow-sm">
+                  বিস্তারিত
+                </a>
+              </div>
+
+              <div class="flex items-center justify-between bg-gray-50 p-2 rounded-lg border border-gray-100 shadow-sm">
+                <div class="flex items-center  gap-3">
+                  <span class="flex-shrink-0">
+                    <img src="images/info-2.svg" alt="Info">
+                  </span>
+                  <p class=" text-sm font-extrabold text-gray-900 leading-snug line-clamp-2">
+                    আগামীকাল মহান স্বাধীনতা দিবস উপলক্ষে স্কুল এবং কলেজ বন্ধ থাকবে।
+                  </p>
+                </div>
+                <a href="#"
+                  class="flex-shrink-0 text-sm font-bold text-green-800 bg-green-50 hover:bg-green-800 hover:text-white rounded-full py-1 px-3 transition duration-200 shadow-sm">
+                  বিস্তারিত
+                </a>
+              </div>
+
+              <div class="flex items-center justify-between bg-gray-50 p-2 rounded-lg border border-gray-100 shadow-sm">
+                <div class="flex items-center  gap-3">
+                  <span class="flex-shrink-0">
+                    <img src="images/info-2.svg" alt="Info">
+                  </span>
+                  <p class=" text-sm font-extrabold text-gray-900 leading-snug line-clamp-2">
+                    আগামীকাল মহান স্বাধীনতা দিবস উপলক্ষে স্কুল এবং কলেজ বন্ধ থাকবে।
+                  </p>
+                </div>
+                <a href="#"
+                  class="flex-shrink-0 text-sm font-bold text-green-800 bg-green-50 hover:bg-green-800 hover:text-white rounded-full py-1 px-3 transition duration-200 shadow-sm">
+                  বিস্তারিত
+                </a>
+              </div>
+            </div>
+
+            <div class="mt-6 text-center">
+              <a href="#"
+                class="inline-flex items-center text-white bg-green-600 hover:bg-green-700 rounded px-4 py-2 transition duration-200 shadow-md">
+                সকল নোটিশ
+                <span class="ml-2">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.5 8.5l4 4-4 4M21 12H3">
+                    </path>
+                  </svg>
+                </span>
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+
+    <!-- <-- starts here -->
+
+    <div class="max-w-7xl mx-auto p-4 py-8 md:p-8 lg:p-5">
+
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between mb-8 relative">
+        <h2 class="text-2xl lg:text-3xl  font-extrabold text-gray-900 mb-4 md:mb-0"> স্কুল পরিচালকদের বাণী
+        </h2>
+
+        <div class="flex space-x-3 absolute top-0 right-100">
+          <button
+            class="swiper-button-prev-custom rounded-full text-white bg-green-600 w-10 h-10 flex items-center justify-center shadow-lg hover:bg-green-700 transition duration-300 ease-in-out"
+            aria-label="Previous Slide">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+            </svg>
+          </button>
+          <button
+            class="swiper-button-next-custom rounded-full text-white bg-green-600 w-10 h-10 flex items-center justify-center shadow-lg hover:bg-green-700 transition duration-300 ease-in-out"
+            aria-label="Next Slide">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+        <div class="lg:col-span-2">
+          <div class="swiper authoritySwiper">
+            <div class="swiper-wrapper">
+
+              <div class="swiper-slide bg-white p-6 rounded-2xl shadow-xl border border-gray-100">
+                <div class="flex flex-col sm:flex-row items-start sm:items-center mb-6 border-b pb-4">
+                  <div
+                    class="flex-shrink-0 w-32 h-32 overflow-hidden sm:mr-6 mb-4 sm:mb-0 rounded-lg border-2 border-green-500 p-0.5">
+                    <img src="images/img-1.png" alt="Principal's Photo" class="w-full h-full object-cover rounded-md">
+                  </div>
+                  <div>
+                    <img src="images/quote.svg" alt="Quote Icon" class="w-10 h-10 mb-2 text-green-600">
+                    <h3 class="text-xl font-extrabold text-gray-900 mb-1">অধ্যক্ষের বাণী</h3>
+                    <p class=" font-semibold text-gray-700">মোঃ মোস্তফা কামাল ভূঁইয়া</p>
+                  </div>
+                </div>
+                <p class="text-gray-700 mb-4 leading-relaxed line-clamp-3">
+                  প্রিয় শিক্ষার্থীবৃন্দ, শুধু আমি আপনাদের সামনে নীতিবোধের একজন শিক্ষক হিসেবেই নয়, একজন অভিভাবক
+                  হিসেবে,
+                  একজন একান্ত বন্ধু হিসেবে...
+                </p>
+                <p class="text-gray-600 mb-6 leading-relaxed line-clamp-3">
+                  আমি আপনাদের জন্য শুভকামনা জানাই। আশা করি আপনারা একজন ভালো মানুষ হিসেবে গড়ে উঠবেন এবং ভবিষ্যতের
+                  চ্যালেঞ্জ মোকাবেলায় প্রস্তুত হবেন।
+                </p>
+                <a href="#"
+                  class="inline-flex items-center text-lg text-green-600 font-bold hover:text-green-800 transition duration-200 group">
+                  আরো পড়ুন
+                  <svg class="ml-2 w-5 h-5 transform group-hover:translate-x-1 transition duration-200" fill="none"
+                    stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M17.5 8.5l4 4-4 4M21 12H3" />
+                  </svg>
+                </a>
+              </div>
+              <div class="swiper-slide bg-white p-6 rounded-2xl shadow-xl border border-gray-100">
+                <div class="flex flex-col sm:flex-row items-start sm:items-center mb-6 border-b pb-4">
+                  <div
+                    class="flex-shrink-0 w-32 h-32 overflow-hidden sm:mr-6 mb-4 sm:mb-0 rounded-lg border-2 border-green-500">
+                    <img src="images/img-2.png" alt="Headmaster's Photo" class="w-full h-full object-cover rounded-md">
+                  </div>
+                  <div>
+                    <img src="images/quote.svg" alt="Quote Icon" class="w-10 h-10 mb-2 text-green-600">
+                    <h3 class="text-xl font-extrabold text-gray-900 mb-1">প্রধান শিক্ষকের বার্তা</h3>
+                    <p class="font-semibold text-gray-700">জনাব আরিফুল ইসলাম</p>
+                  </div>
+                </div>
+                <p class="text-gray-700 mb-4 leading-relaxed line-clamp-3">
+                  একটি আলোকিত সমাজ গঠনে শিক্ষার কোনো বিকল্প নেই। আমরা বদ্ধপরিকর একটি সম্পূর্ণ, আধুনিক এবং
+                  মূল্যবোধ-ভিত্তিক শিক্ষা নিশ্চিত করতে।
+                </p>
+                <p class="text-gray-600 mb-6 leading-relaxed line-clamp-3">
+                  সকল ছাত্র-ছাত্রী, শিক্ষক ও অভিভাবককে আমি আন্তরিক শুভেচ্ছা জানাই। সম্মিলিত প্রচেষ্টাই আমাদের সাফল্য।
+                </p>
+                <a href="#"
+                  class="inline-flex items-center text-lg text-green-600 font-bold hover:text-green-800 transition duration-200 group">
+                  আরো পড়ুন
+                  <svg class="ml-2 w-5 h-5 transform group-hover:translate-x-1 transition duration-200" fill="none"
+                    stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M17.5 8.5l4 4-4 4M21 12H3" />
+                  </svg>
+                </a>
+              </div>
+              <div class="swiper-slide bg-white p-6 rounded-2xl shadow-xl border border-gray-100">
+                <div class="flex flex-col sm:flex-row items-start sm:items-center mb-6 border-b pb-4">
+                  <div
+                    class="flex-shrink-0 w-32 h-32 overflow-hidden sm:mr-6 mb-4 sm:mb-0 rounded-lg border-2 border-green-500">
+                    <img src="images/img-3.png" alt="Director's Photo" class="w-full h-full object-cover rounded-md">
+                  </div>
+                  <div>
+                    <img src="images/quote.svg" alt="Quote Icon" class="w-10 h-10 mb-2 text-blue-600">
+                    <h3 class="text-xl font-extrabold text-gray-900 mb-1">পরিচালকের বাণী</h3>
+                    <p class="text- font-semibold text-gray-700">জনাব এক্স ওয়াই জেড</p>
+                  </div>
+                </div>
+                <p class="text-gray-700 mb-4 leading-relaxed line-clamp-3">
+                  প্রিয় শিক্ষার্থীবৃন্দ, শুধু আমি আপনাদের সামনে নীতিবোধের একজন শিক্ষক হিসেবেই নয়, একজন অভিভাবক
+                  হিসেবে,
+                  একজন একান্ত বন্ধু হিসেবে...
+                </p>
+                <p class="text-gray-600 mb-6 leading-relaxed line-clamp-3">
+                  আমি আপনাদের জন্য শুভকামনা জানাই। আশা করি আপনারা একজন ভালো মানুষ হিসেবে গড়ে উঠবেন...
+                </p>
+                <a href="#"
+                  class="inline-flex items-center text-lg text-green-600 font-bold hover:text-green-800 transition duration-200 group">
+                  আরো পড়ুন
+                  <svg class="ml-2 w-5 h-5 transform group-hover:translate-x-1 transition duration-200" fill="none"
+                    stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M17.5 8.5l4 4-4 4M21 12H3" />
+                  </svg>
+                </a>
+              </div>
+
+            </div>
+          </div>
+
+          <div>
+            <div class="flex items-center gap-3 ">
+              <h2 class="text-2xl  lg:text-3xl font-extrabold text-gray-900 mb-4 mt-10"> শিক্ষকবৃন্দ </h2>
+              <div class="border-b-1 mt-10 bg-gray-700  w-full"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-10">
+              <div class="bg-white shadow-lg hover:shadow-xl rounded-xl overflow-hidden">
+                <div class="md:flex">
+                  <div class="md:shrink-0 flex justify-center items-center p-3">
+                    <img class="h-32 w-32 object-cover md:h-36 md:w-36 rounded-lg" src="images/img-1 (1).png"
+                      alt="Profile image of Abdullah Al Noman">
+                  </div>
+                  <div class="p-4 flex flex-col justify-center">
+                    <div class="text-base text-gray-800 font-semibold">আব্দুল্লাহ আল নোমান</div>
+                    <p class="mt-0.5 text-gray-500 text-xs">(সিনিয়র বাংলা শিক্ষক)</p>
+
+                    <div class="mt-3 flex space-x-2">
+                      <a href="#"
+                        class="w-8 h-8 bg-green-500 hover:bg-green-600 rounded-full flex items-center justify-center text-white text-md">
+                        <i class="fas fa-phone"></i>
+                      </a>
+                      <a href="#"
+                        class="w-8 h-8 bg-green-500 hover:bg-green-600 rounded-full flex items-center justify-center text-white text-md">
+                        <i class="fas fa-envelope"></i>
+                      </a>
+                      <a href="#"
+                        class="w-8 h-8 bg-green-500 hover:bg-green-600 rounded-full flex items-center justify-center text-white text-md">
+                        <i class="fab fa-facebook-f"></i>
+                      </a>
+                      <a href="#"
+                        class="w-8 h-8 bg-green-500 hover:bg-green-600 rounded-full flex items-center justify-center text-white text-md">
+                        <i class="fab fa-linkedin-in"></i>
+                      </a>
+                    </div>
+
+                    <div class="mt-3">
+                      <a href="#"
+                        class="inline-flex items-center px-3 py-1.5 border border-transparent text-xs font-medium rounded-md text-green-700 bg-green-100 hover:bg-green-200 transition duration-150">
+                        বিস্তারিত <i class="ml-1.5 fas fa-arrow-right"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="bg-white shadow-lg hover:shadow-xl rounded-xl overflow-hidden">
+                <div class="md:flex">
+                  <div class="md:shrink-0 flex justify-center items-center p-3">
+                    <img class="h-32 w-32 object-cover md:h-36 md:w-36 rounded-lg" src="images/img-2 (1).png"
+                      alt="Profile image of Abdullah Al Noman">
+                  </div>
+                  <div class="p-4 flex flex-col justify-center">
+                    <div class="text-base text-gray-800 font-semibold">আব্দুল্লাহ আল নোমান</div>
+                    <p class="mt-0.5 text-gray-500 text-xs">(সিনিয়র বাংলা শিক্ষক)</p>
+
+                    <div class="mt-3 flex space-x-2">
+                      <a href="#"
+                        class="w-8 h-8 bg-green-500 hover:bg-green-600 rounded-full flex items-center justify-center text-white text-md">
+                        <i class="fas fa-phone"></i>
+                      </a>
+                      <a href="#"
+                        class="w-8 h-8 bg-green-500 hover:bg-green-600 rounded-full flex items-center justify-center text-white text-md">
+                        <i class="fas fa-envelope"></i>
+                      </a>
+                      <a href="#"
+                        class="w-8 h-8 bg-green-500 hover:bg-green-600 rounded-full flex items-center justify-center text-white text-md">
+                        <i class="fab fa-facebook-f"></i>
+                      </a>
+                      <a href="#"
+                        class="w-8 h-8 bg-green-500 hover:bg-green-600 rounded-full flex items-center justify-center text-white text-md">
+                        <i class="fab fa-linkedin-in"></i>
+                      </a>
+                    </div>
+
+                    <div class="mt-3">
+                      <a href="#"
+                        class="inline-flex items-center px-3 py-1.5 border border-transparent text-xs font-medium rounded-md text-green-700 bg-green-100 hover:bg-green-200 transition duration-150">
+                        বিস্তারিত <i class="ml-1.5 fas fa-arrow-right"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-10">
+            <div class="bg-white shadow-lg hover:shadow-xl rounded-xl overflow-hidden">
+              <div class="md:flex">
+                <div class="md:shrink-0 flex justify-center items-center p-3">
+                  <img class="h-32 w-32 object-cover md:h-36 md:w-36 rounded-lg" src="images/img-3.png"
+                    alt="Profile image of Abdullah Al Noman">
+                </div>
+                <div class="p-4 flex flex-col justify-center">
+                  <div class="text-base text-gray-800 font-semibold">আব্দুল্লাহ আল নোমান</div>
+                  <p class="mt-0.5 text-gray-500 text-xs">(সিনিয়র বাংলা শিক্ষক)</p>
+
+                  <div class="mt-3 flex space-x-2">
+                    <a href="#"
+                      class="w-8 h-8 bg-green-500 hover:bg-green-600 rounded-full flex items-center justify-center text-white text-md">
+                      <i class="fas fa-phone"></i>
+                    </a>
+                    <a href="#"
+                      class="w-8 h-8 bg-green-500 hover:bg-green-600 rounded-full flex items-center justify-center text-white text-md">
+                      <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="#"
+                      class="w-8 h-8 bg-green-500 hover:bg-green-600 rounded-full flex items-center justify-center text-white text-md">
+                      <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#"
+                      class="w-8 h-8 bg-green-500 hover:bg-green-600 rounded-full flex items-center justify-center text-white text-md">
+                      <i class="fab fa-linkedin-in"></i>
+                    </a>
+                  </div>
+
+                  <div class="mt-3">
+                    <a href="#"
+                      class="inline-flex items-center px-3 py-1.5 border border-transparent text-xs font-medium rounded-md text-green-700 bg-green-100 hover:bg-green-200 transition duration-150">
+                      বিস্তারিত <i class="ml-1.5 fas fa-arrow-right"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="bg-white shadow-lg hover:shadow-xl rounded-xl overflow-hidden">
+              <div class="md:flex">
+                <div class="md:shrink-0 flex justify-center items-center p-3">
+                  <img class="h-32 w-32 object-cover md:h-36 md:w-36 rounded-lg" src="images/img-4.png"
+                    alt="Profile image of Abdullah Al Noman">
+                </div>
+                <div class="p-4 flex flex-col justify-center">
+                  <div class="text-base text-gray-800 font-semibold">আব্দুল্লাহ আল নোমান</div>
+                  <p class="mt-0.5 text-gray-500 text-xs">(সিনিয়র বাংলা শিক্ষক)</p>
+
+                  <div class="mt-3 flex space-x-2">
+                    <a href="#"
+                      class="w-8 h-8 bg-green-500 hover:bg-green-600 rounded-full flex items-center justify-center text-white text-md">
+                      <i class="fas fa-phone"></i>
+                    </a>
+                    <a href="#"
+                      class="w-8 h-8 bg-green-500 hover:bg-green-600 rounded-full flex items-center justify-center text-white text-md">
+                      <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="#"
+                      class="w-8 h-8 bg-green-500 hover:bg-green-600 rounded-full flex items-center justify-center text-white text-md">
+                      <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#"
+                      class="w-8 h-8 bg-green-500 hover:bg-green-600 rounded-full flex items-center justify-center text-white text-md">
+                      <i class="fab fa-linkedin-in"></i>
+                    </a>
+                  </div>
+
+                  <div class="mt-3">
+                    <a href="#"
+                      class="inline-flex items-center px-3 py-1.5 border border-transparent text-xs font-medium rounded-md text-green-700 bg-green-100 hover:bg-green-200 transition duration-150">
+                      বিস্তারিত <i class="ml-1.5 fas fa-arrow-right"></i>
+                    </a>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center">
+            <a href="#"
+              class="mt-8 inline-flex items-center px-6 py-3 bg-green-600 hover:bg-green-700 text-white font-bold rounded-lg shadow-md transition duration-200">
+              সকল শিক্ষকবৃন্দ
+              <svg class="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.5 8.5l4 4-4 4M21 12H3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-1 space-y-6">
+
+          <div class="bg-white p-6 shadow-xl rounded-2xl border-t-4 border-red-500">
+            <div class="flex items-center justify-center border-b pb-3 mb-4">
+              <h3 class="flex items-center text-2xl font-extrabold text-gray-800">
+                <img src="images/book.svg" alt="" class="w-6 h-6 mr-2">
+                গুরুত্বপূর্ণ লিংক সমূহ
+              </h3>
+            </div>
+
+            <div class="space-y-4">
+              <div class="flex items-center justify-between group">
+                <a href="#"
+                  class="flex items-center text-gray-700 font-medium group-hover:text-red-600 transition duration-200">
+                  <img src="images/link.svg" alt="" class=" w-5 h-5 text-red-500 mr-3 flex-shrink-0">
+                  শিক্ষা মন্ত্রণালয়
+                </a>
+                <a href="#"
+                  class="text-sm font-bold text-red-700 bg-red-50 px-3 py-1 rounded-full hover:bg-red-100 transition duration-200 whitespace-nowrap">
+                  ভিজিট করুন
+                </a>
+              </div>
+              <div class="flex items-center justify-between group">
+                <a href="#"
+                  class="flex items-center text-gray-700 font-medium group-hover:text-red-600 transition duration-200">
+                  <img src="images/link.svg" alt="" class=" w-5 h-5 text-red-500 mr-3 flex-shrink-0">
+                  শিক্ষা মন্ত্রণালয়
+                </a>
+                <a href="#"
+                  class="text-sm font-bold text-red-700 bg-red-50 px-3 py-1 rounded-full hover:bg-red-100 transition duration-200 whitespace-nowrap">
+                  ভিজিট করুন
+                </a>
+              </div>
+              <div class="flex items-center justify-between group">
+                <a href="#"
+                  class="flex items-center text-gray-700 font-medium group-hover:text-red-600 transition duration-200">
+                  <img src="images/link.svg" alt="" class=" w-5 h-5 text-red-500 mr-3 flex-shrink-0">
+                  শিক্ষা মন্ত্রণালয়
+                </a>
+                <a href="#"
+                  class="text-sm font-bold text-red-700 bg-red-50 px-3 py-1 rounded-full hover:bg-red-100 transition duration-200 whitespace-nowrap">
+                  ভিজিট করুন
+                </a>
+              </div>
+              <div class="flex items-center justify-between group">
+                <a href="#"
+                  class="flex items-center text-gray-700 font-medium group-hover:text-red-600 transition duration-200">
+                  <img src="images/link.svg" alt="" class=" w-5 h-5 text-red-500 mr-3 flex-shrink-0">
+                  শিক্ষা মন্ত্রণালয়
+                </a>
+                <a href="#"
+                  class="text-sm font-bold text-red-700 bg-red-50 px-3 py-1 rounded-full hover:bg-red-100 transition duration-200 whitespace-nowrap">
+                  ভিজিট করুন
+                </a>
+              </div>
+              <div class="flex items-center justify-between group">
+                <a href="#"
+                  class="flex items-center text-gray-700 font-medium group-hover:text-red-600 transition duration-200">
+                  <img src="images/link.svg" alt="" class=" w-5 h-5 text-red-500 mr-3 flex-shrink-0">
+                  শিক্ষা মন্ত্রণালয়
+                </a>
+                <a href="#"
+                  class="text-sm font-bold text-red-700 bg-red-50 px-3 py-1 rounded-full hover:bg-red-100 transition duration-200 whitespace-nowrap">
+                  ভিজিট করুন
+                </a>
+              </div>
+              <div class="flex items-center justify-between group">
+                <a href="#"
+                  class="flex items-center text-gray-700 font-medium group-hover:text-red-600 transition duration-200">
+                  <img src="images/link.svg" alt="" class=" w-5 h-5 text-red-500 mr-3 flex-shrink-0">
+                  শিক্ষা মন্ত্রণালয়
+                </a>
+                <a href="#"
+                  class="text-sm font-bold text-red-700 bg-red-50 px-3 py-1 rounded-full hover:bg-red-100 transition duration-200 whitespace-nowrap">
+                  ভিজিট করুন
+                </a>
+              </div>
+              <div class="flex items-center justify-between group">
+                <a href="#"
+                  class="flex items-center text-gray-700 font-medium group-hover:text-red-600 transition duration-200">
+                  <img src="images/link.svg" alt="" class=" w-5 h-5 text-red-500 mr-3 flex-shrink-0">
+                  শিক্ষা মন্ত্রণালয়
+                </a>
+                <a href="#"
+                  class="text-sm font-bold text-red-700 bg-red-50 px-3 py-1 rounded-full hover:bg-red-100 transition duration-200 whitespace-nowrap">
+                  ভিজিট করুন
+                </a>
+              </div>
+              <div class="flex items-center justify-between group">
+                <a href="#"
+                  class="flex items-center text-gray-700 font-medium group-hover:text-red-600 transition duration-200">
+                  <img src="images/link.svg" alt="" class=" w-5 h-5 text-red-500 mr-3 flex-shrink-0">
+                  শিক্ষা মন্ত্রণালয়
+                </a>
+                <a href="#"
+                  class="text-sm font-bold text-red-700 bg-red-50 px-3 py-1 rounded-full hover:bg-red-100 transition duration-200 whitespace-nowrap">
+                  ভিজিট করুন
+                </a>
+              </div>
+              <div class="flex items-center justify-between group">
+                <a href="#"
+                  class="flex items-center text-gray-700 font-medium group-hover:text-red-600 transition duration-200">
+                  <img src="images/link.svg" alt="" class=" w-5 h-5 text-red-500 mr-3 flex-shrink-0">
+                  মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তর
+                </a>
+                <a href="#"
+                  class="text-sm font-bold text-red-700 bg-red-50 px-3 py-1 rounded-full hover:bg-red-100 transition duration-200 whitespace-nowrap">
+                  ভিজিট করুন
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white p-6 shadow-xl rounded-2xl border-t-4 border-blue-500">
+            <h3 class="text-xl font-extrabold text-gray-800 mb-5 pb-2 border-b border-gray-200">
+              অন্যান্য লিংক সমূহ
+            </h3>
+            <div class="space-y-4">
+              <div class="flex items-center justify-between group">
+                <a href="#"
+                  class="flex items-center text-gray-700 font-medium group-hover:text-blue-600 transition duration-200">
+                  <img src="images/link.svg" alt="" class=" w-5 h-5 text-red-500 mr-3 flex-shrink-0">
+                  ওয়েব মেইল লগইন
+                </a>
+                <a href="#"
+                  class="text-sm font-bold text-blue-700 bg-blue-50 px-3 py-1 rounded-full hover:bg-blue-100 transition duration-200 whitespace-nowrap">
+                  ভিজিট করুন
+                </a>
+              </div>
+              <div class="flex items-center justify-between group">
+                <a href="#"
+                  class="flex items-center text-gray-700 font-medium group-hover:text-blue-600 transition duration-200">
+                  <img src="images/link.svg" alt="" class=" w-5 h-5 text-red-500 mr-3 flex-shrink-0">
+                  নোটিশ বোর্ড
+                </a>
+                <a href="#"
+                  class="text-sm font-bold text-blue-700 bg-blue-50 px-3 py-1 rounded-full hover:bg-blue-100 transition duration-200 whitespace-nowrap">
+                  ভিজিট করুন
+                </a>
+              </div>
+              <div class="flex items-center justify-between group">
+                <a href="#"
+                  class="flex items-center text-gray-700 font-medium group-hover:text-blue-600 transition duration-200">
+                  <img src="images/link.svg" alt="" class=" w-5 h-5 text-red-500 mr-3 flex-shrink-0">
+                  নোটিশ বোর্ড
+                </a>
+                <a href="#"
+                  class="text-sm font-bold text-blue-700 bg-blue-50 px-3 py-1 rounded-full hover:bg-blue-100 transition duration-200 whitespace-nowrap">
+                  ভিজিট করুন
+                </a>
+              </div>
+              <div class="flex items-center justify-between group">
+                <a href="#"
+                  class="flex items-center text-gray-700 font-medium group-hover:text-blue-600 transition duration-200">
+                  <img src="images/link.svg" alt="" class=" w-5 h-5 text-red-500 mr-3 flex-shrink-0">
+                  নোটিশ বোর্ড
+                </a>
+                <a href="#"
+                  class="text-sm font-bold text-blue-700 bg-blue-50 px-3 py-1 rounded-full hover:bg-blue-100 transition duration-200 whitespace-nowrap">
+                  ভিজিট করুন
+                </a>
+              </div>
+              <div class="flex items-center justify-between group">
+                <a href="#"
+                  class="flex items-center text-gray-700 font-medium group-hover:text-blue-600 transition duration-200">
+                  <img src="images/link.svg" alt="" class=" w-5 h-5 text-red-500 mr-3 flex-shrink-0">
+                  নোটিশ বোর্ড
+                </a>
+                <a href="#"
+                  class="text-sm font-bold text-blue-700 bg-blue-50 px-3 py-1 rounded-full hover:bg-blue-100 transition duration-200 whitespace-nowrap">
+                  ভিজিট করুন
+                </a>
+              </div>
+              <div class="flex items-center justify-between group">
+                <a href="#"
+                  class="flex items-center text-gray-700 font-medium group-hover:text-blue-600 transition duration-200">
+                  <img src="images/link.svg" alt="" class=" w-5 h-5 text-red-500 mr-3 flex-shrink-0">
+                  নোটিশ বোর্ড
+                </a>
+                <a href="#"
+                  class="text-sm font-bold text-blue-700 bg-blue-50 px-3 py-1 rounded-full hover:bg-blue-100 transition duration-200 whitespace-nowrap">
+                  ভিজিট করুন
+                </a>
+              </div>
+              <div class="flex items-center justify-between group">
+                <a href="#"
+                  class="flex items-center text-gray-700 font-medium group-hover:text-blue-600 transition duration-200">
+                  <img src="images/link.svg" alt="" class=" w-5 h-5 text-red-500 mr-3 flex-shrink-0">
+                  নোটিশ বোর্ড
+                </a>
+                <a href="#"
+                  class="text-sm font-bold text-blue-700 bg-blue-50 px-3 py-1 rounded-full hover:bg-blue-100 transition duration-200 whitespace-nowrap">
+                  ভিজিট করুন
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <!-- ends here -->
+
+    <!-- strats here -->
+
+    <section class="py-16 **bg-blue-50**">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="flex items-center mb-10">
+          <h2
+            class="text-xl sm:text-2xl md:text-3xl font-extrabold text-gray-800 whitespace-normal sm:whitespace-nowrap mr-4">
+            ছবি এবং ভিডিও গ্যালারী
+          </h2>
+
+          <span class="hidden sm:inline flex-grow h-[1px] bg-green-600 mr-4"></span>
+
+          <div class="flex space-x-3">
+            <button
+              class="swiper-button-prev-custom p-2 rounded-full bg-white hover:bg-gray-100 shadow-md text-gray-700 transition">
+              <i class="fas fa-arrow-left text-xl"></i>
+            </button>
+            <button
+              class="swiper-button-next-custom p-2 rounded-full bg-white hover:bg-gray-100 shadow-md text-gray-700 transition">
+              <i class="fas fa-arrow-right text-xl"></i>
+            </button>
+          </div>
+        </div>
+
+
+        <div class="swiper image-gallery-swiper">
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="relative overflow-hidden rounded-2xl shadow-lg h-80 md:h-96 cursor-pointer group">
+                <img src="images/img-1 (2).png" alt="বিদ্যালয়ের সামনের ছবি"
+                  class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+
+                <div class="absolute inset-0 flex items-center justify-center">
+                  <div class="relative">
+                    <span
+                      class="absolute inset-0 rounded-full bg-gradient-to-r from-purple-400 via-pink-500 to-red-500 animate-ping"></span>
+                    <button
+                      class="relative w-16 h-16 bg-white bg-opacity-80 rounded-full flex items-center justify-center text-green-500 hover:bg-opacity-100 transition duration-300 transform hover:scale-110 focus:outline-none"
+                      aria-label="Play video about learning">
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8">
+                        <path fill-rule="evenodd"
+                          d="M4.5 5.653c0-1.426 1.529-2.38 2.875-1.615l11.04 6.347c1.23.708 1.23 2.14 0 2.848L7.374 21.92c-1.346.765-2.875-.189-2.875-1.615V5.653Z"
+                          clip-rule="evenodd" />
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-black/30  to-transparent flex items-end p-6 text-white">
+                  <h3 class="text-lg md:text-xl font-semibold">বিদ্যালয়ের সামনের ছবি</h3>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="relative overflow-hidden rounded-2xl shadow-lg h-80 md:h-96 cursor-pointer group">
+                <img src="images/img-2 (2).png" alt="বিদ্যালয়ের ভিতরের ভিডিও"
+                  class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+
+                <div class="absolute inset-0 flex items-center justify-center">
+                  <div class="relative">
+                    <span
+                      class="absolute inset-0 rounded-full bg-gradient-to-r from-purple-400 via-pink-500 to-red-500 animate-ping"></span>
+                    <button
+                      class="relative w-16 h-16 bg-white bg-opacity-80 rounded-full flex items-center justify-center text-green-500 hover:bg-opacity-100 transition duration-300 transform hover:scale-110 focus:outline-none"
+                      aria-label="Play video about learning">
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8">
+                        <path fill-rule="evenodd"
+                          d="M4.5 5.653c0-1.426 1.529-2.38 2.875-1.615l11.04 6.347c1.23.708 1.23 2.14 0 2.848L7.374 21.92c-1.346.765-2.875-.189-2.875-1.615V5.653Z"
+                          clip-rule="evenodd" />
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-black/30  to-transparent flex items-end p-6 text-white">
+                  <h3 class="text-lg md:text-xl font-semibold">বিদ্যালয়ের ভিতরের ভিডিও</h3>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="relative overflow-hidden rounded-2xl shadow-lg h-80 md:h-96 cursor-pointer group">
+                <img src="images/img-3 (1).png" alt="বার্ষিক ক্রীড়া অনুষ্ঠান"
+                  class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+
+                <div class="absolute inset-0 flex items-center justify-center">
+                  <div class="relative">
+                    <span
+                      class="absolute inset-0 rounded-full bg-gradient-to-r from-purple-400 via-pink-500 to-red-500 animate-ping"></span>
+                    <button
+                      class="relative w-16 h-16 bg-white bg-opacity-80 rounded-full flex items-center justify-center text-green-500 hover:bg-opacity-100 transition duration-300 transform hover:scale-110 focus:outline-none"
+                      aria-label="Play video about learning">
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8">
+                        <path fill-rule="evenodd"
+                          d="M4.5 5.653c0-1.426 1.529-2.38 2.875-1.615l11.04 6.347c1.23.708 1.23 2.14 0 2.848L7.374 21.92c-1.346.765-2.875-.189-2.875-1.615V5.653Z"
+                          clip-rule="evenodd" />
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-black/30  to-transparent flex items-end p-6 text-white">
+                  <h3 class="text-lg md:text-xl font-semibold">বার্ষিক ক্রীড়া অনুষ্ঠানের ছবি</h3>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="relative overflow-hidden rounded-2xl shadow-lg h-80 md:h-96 cursor-pointer group">
+                <img src="images/img-1 (2).png" alt="অন্যান্য ভিডিও"
+                  class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+
+                <div class="absolute inset-0 flex items-center justify-center">
+                  <div class="relative">
+                    <span
+                      class="absolute inset-0 rounded-full bg-gradient-to-r from-purple-400 via-pink-500 to-red-500 animate-ping"></span>
+                    <button
+                      class="relative w-16 h-16 bg-white bg-opacity-80 rounded-full flex items-center justify-center text-green-500 hover:bg-opacity-100 transition duration-300 transform hover:scale-110 focus:outline-none"
+                      aria-label="Play video about learning">
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8">
+                        <path fill-rule="evenodd"
+                          d="M4.5 5.653c0-1.426 1.529-2.38 2.875-1.615l11.04 6.347c1.23.708 1.23 2.14 0 2.848L7.374 21.92c-1.346.765-2.875-.189-2.875-1.615V5.653Z"
+                          clip-rule="evenodd" />
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent flex items-end p-6 text-white">
+                  <h3 class="text-lg md:text-xl font-semibold">অন্যান্য ভিডিও</h3>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="text-center mt-12">
+          <a href="#"
+            class="inline-flex items-center justify-center px-8 py-3 rounded-lg text-white bg-green-600 hover:bg-green-700 font-semibold shadow-md transition">
+            আরো দেখুন
+            <svg class="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </a>
+        </div>
+
+      </div>
+    </section>
+    <!-- 
+    ends -->
+
+    <!-- starts here -->
+    <section class="py-10 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="flex items-center mb-10">
+          <h2 class="text-4xl font-bold text-gray-800 whitespace-nowrap mr-4">
+            কমিটির সদস্যবৃন্দ
+          </h2>
+          <span class="h-[1px] bg-green-600 flex-grow"></span>
+        </div>
+
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+          <div
+            class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 flex flex-col items-center text-center border border-gray-100">
+            <div class="w-40 h-40 mb-5">
+              <img class="w-full h-full object-cover rounded-full border-4 border-green-500/50 p-1"
+                src="images/img-1 (3).png">
+            </div>
+
+            <h3 class="text-xl font-bold text-gray-900 mb-1">আব্দুল লতিফ খান</h3>
+            <p class="text-sm text-gray-600 font-medium">(সাবেক সভাপতি)</p>
+
+            <div class="mt-4 text-sm text-gray-600 space-y-1">
+              <p>সময় যোগান: <span class="font-semibold">১ জানুয়ারি, ২০২২</span></p>
+              <p>সময় মেয়াদকাল: <span class="font-semibold">১ জানুয়ারি, ২০২৭</span></p>
+            </div>
+
+            <div class="flex space-x-3 mt-5">
+              <a href="#"
+                class="w-8 h-8 rounded-full bg-green-500 hover:bg-green-600 text-white flex items-center justify-center transition duration-300"
+                aria-label="Phone">
+                <i class="fas fa-phone-alt text-sm"></i>
+              </a>
+              <a href="#"
+                class="w-8 h-8 rounded-full bg-green-500 hover:bg-green-600 text-white flex items-center justify-center transition duration-300"
+                aria-label="Email">
+                <i class="fas fa-envelope text-sm"></i>
+              </a>
+              <a href="#"
+                class="w-8 h-8 rounded-full bg-green-500 hover:bg-green-600 text-white flex items-center justify-center transition duration-300"
+                aria-label="Facebook">
+                <i class="fab fa-facebook-f text-sm"></i>
+              </a>
+              <a href="#"
+                class="w-8 h-8 rounded-full bg-green-500 hover:bg-green-600 text-white flex items-center justify-center transition duration-300"
+                aria-label="LinkedIn">
+                <i class="fab fa-linkedin-in text-sm"></i>
+              </a>
+            </div>
+          </div>
+
+          <div
+            class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 flex flex-col items-center text-center border border-gray-100">
+            <div class="w-40 h-40 mb-5">
+              <img class="w-full h-full object-cover rounded-full border-4 border-green-500/50 p-1"
+                src="images/img-2 (3).png">
+            </div>
+
+            <h3 class="text-xl font-bold text-gray-900 mb-1">হাসমত উল্লাহ</h3>
+            <p class="text-sm text-gray-600 font-medium">(সাবেক সহ-সভাপতি)</p>
+
+            <div class="mt-4 text-sm text-gray-600 space-y-1">
+              <p>সময় যোগান: <span class="font-semibold">১ জানুয়ারি, ২০২২</span></p>
+              <p>সময় মেয়াদকাল: <span class="font-semibold">১ জানুয়ারি, ২০২৭</span></p>
+            </div>
+
+            <div class="flex space-x-3 mt-5">
+              <a href="#"
+                class="w-8 h-8 rounded-full bg-green-500 hover:bg-green-600 text-white flex items-center justify-center transition duration-300"
+                aria-label="Phone">
+                <i class="fas fa-phone-alt text-sm"></i>
+              </a>
+              <a href="#"
+                class="w-8 h-8 rounded-full bg-green-500 hover:bg-green-600 text-white flex items-center justify-center transition duration-300"
+                aria-label="Facebook">
+                <i class="fab fa-facebook-f text-sm"></i>
+              </a>
+              <a href="#"
+                class="w-8 h-8 rounded-full bg-green-500 hover:bg-green-600 text-white flex items-center justify-center transition duration-300"
+                aria-label="Email">
+                <i class="fas fa-envelope text-sm"></i>
+              </a>
+              <a href="#"
+                class="w-8 h-8 rounded-full bg-green-500 hover:bg-green-600 text-white flex items-center justify-center transition duration-300"
+                aria-label="LinkedIn">
+                <i class="fab fa-linkedin-in text-sm"></i>
+              </a>
+            </div>
+          </div>
+
+          <div
+            class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 flex flex-col items-center text-center border border-gray-100">
+            <div class="w-40 h-40 mb-5">
+              <img class="w-full h-full object-cover rounded-full border-4 border-green-500/50 p-1"
+                src="images/img-3 (2).png">
+            </div>
+
+            <h3 class=" text-xl font-bold text-gray-900 mb-1">রেজাউল ইসলাম</h3>
+            <p class="text-sm text-gray-600 font-medium">(সাবেক অফিসার)</p>
+
+            <div class="mt-4 text-sm text-gray-600 space-y-1">
+              <p>সময় যোগান: <span class="font-semibold">১ জানুয়ারি, ২০২২</span></p>
+              <p>সময় মেয়াদকাল: <span class="font-semibold">১ জানুয়ারি, ২০২৭</span></p>
+            </div>
+
+            <div class="flex space-x-3 mt-5">
+              <a href="#"
+                class="w-8 h-8 rounded-full bg-green-500 hover:bg-green-600 text-white flex items-center justify-center transition duration-300"
+                aria-label="Phone">
+                <i class="fas fa-phone-alt text-sm"></i>
+              </a>
+              <a href="#"
+                class="w-8 h-8 rounded-full bg-green-500 hover:bg-green-600 text-white flex items-center justify-center transition duration-300"
+                aria-label="Facebook">
+                <i class="fab fa-facebook-f text-sm"></i>
+              </a>
+              <a href="#"
+                class="w-8 h-8 rounded-full bg-green-500 hover:bg-green-600 text-white flex items-center justify-center transition duration-300"
+                aria-label="Email">
+                <i class="fas fa-envelope text-sm"></i>
+              </a>
+              <a href="#"
+                class="w-8 h-8 rounded-full bg-green-500 hover:bg-green-600 text-white flex items-center justify-center transition duration-300"
+                aria-label="LinkedIn">
+                <i class="fab fa-linkedin-in text-sm"></i>
+              </a>
+            </div>
+          </div>
+
+          <div
+            class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 flex flex-col items-center text-center border border-gray-100">
+            <div class="w-40 h-40 mb-5">
+              <img class="w-full h-full object-cover rounded-full border-4 border-green-500/50 p-1"
+                src="images/img-4 (1).png" alt="মাহবুব আলম">
+            </div>
+
+            <h3 class="text-xl font-bold text-gray-900 mb-1">মাহবুব আলম</h3>
+            <p class="text-sm text-gray-600 font-medium">(সাবেক সেক্রেটারী)</p>
+
+            <div class="mt-4 text-sm text-gray-600 space-y-1">
+              <p>সময় যোগান: <span class="font-semibold">১ জানুয়ারি, ২০২২</span></p>
+              <p>সময় মেয়াদকাল: <span class="font-semibold">১ জানুয়ারি, ২০২৭</span></p>
+            </div>
+
+            <div class="flex space-x-3 mt-5">
+              <a href="#"
+                class="w-8 h-8 rounded-full bg-green-500 hover:bg-green-600 text-white flex items-center justify-center transition duration-300"
+                aria-label="Phone">
+                <i class="fas fa-phone-alt text-sm"></i>
+              </a>
+              <a href="#"
+                class="w-8 h-8 rounded-full bg-green-500 hover:bg-green-600 text-white flex items-center justify-center transition duration-300"
+                aria-label="Email">
+                <i class="fas fa-envelope text-sm"></i>
+              </a>
+              <a href="#"
+                class="w-8 h-8 rounded-full bg-green-500 hover:bg-green-600 text-white flex items-center justify-center transition duration-300"
+                aria-label="Facebook">
+                <i class="fab fa-facebook-f text-sm"></i>
+              </a>
+              <a href="#"
+                class="w-8 h-8 rounded-full bg-green-500 hover:bg-green-600 text-white flex items-center justify-center transition duration-300"
+                aria-label="LinkedIn">
+                <i class="fab fa-linkedin-in text-sm"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-12">
+          <a href="#"
+            class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-white bg-green-500 hover:bg-green-600 transition duration-300 shadow-md">
+            আরও দেখুন <i class="fas fa-arrow-right ml-2 text-sm"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- starts ends -->
+
+
+    <!-- start here -->
+    <section class="bg-gray-50 py-16">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="bg-white rounded-2xl shadow-xl border border-gray-200 p-8 md:p-12 font-sans">
+          <div class="flex items-center mb-10">
+            <h2 class="text-4xl font-bold text-gray-800 whitespace-nowrap mr-4">
+              শ্রেণিভিত্তিক ছাত্র পরিসংখ্যান
+            </h2>
+            <span class="h-[1px] bg-green-600 flex-grow"></span>
+          </div>
+
+
+          <div class="flex flex-wrap justify-center gap-6 sm:gap-8 md:gap-12">
+
+            <div
+              class="flex flex-col items-center justify-center p-6 w-36 h-36 md:w-44 md:h-44 rounded-full border-2 border-gray-200 shadow-md text-center bg-white hover:border-green-600 transition-all duration-300 hover:shadow-lg">
+              <div class="text-4xl md:text-5xl font-extrabold text-green-600 counter" data-target="120">0</div>
+              <div class="text-sm text-gray-600 mt-1">মোট ছাত্র</div>
+              <div class="text-base font-bold text-gray-800 mt-0.5">দশম শ্রেণী</div>
+            </div>
+
+            <div
+              class="flex flex-col items-center justify-center p-6 w-36 h-36 md:w-44 md:h-44 rounded-full border-2 border-gray-200 shadow-md text-center bg-white hover:border-green-600 transition-all duration-300 hover:shadow-lg">
+              <div class="text-4xl md:text-5xl font-extrabold text-green-600 counter" data-target="95">0</div>
+              <div class="text-sm text-gray-600 mt-1">মোট ছাত্র</div>
+              <div class="text-base font-bold text-gray-800 mt-0.5">নবম শ্রেণী</div>
+            </div>
+
+            <div
+              class="flex flex-col items-center justify-center p-6 w-36 h-36 md:w-44 md:h-44 rounded-full border-2 border-gray-200 shadow-md text-center bg-white hover:border-green-600 transition-all duration-300 hover:shadow-lg">
+              <div class="text-4xl md:text-5xl font-extrabold text-green-600 counter" data-target="80">0</div>
+              <div class="text-sm text-gray-600 mt-1">মোট ছাত্র</div>
+              <div class="text-base font-bold text-gray-800 mt-0.5">অষ্টম শ্রেণী</div>
+            </div>
+
+            <div
+              class="flex flex-col items-center justify-center p-6 w-36 h-36 md:w-44 md:h-44 rounded-full border-2 border-gray-200 shadow-md text-center bg-white hover:border-green-600 transition-all duration-300 hover:shadow-lg">
+              <div class="text-4xl md:text-5xl font-extrabold text-green-600 counter" data-target="160">0</div>
+              <div class="text-sm text-gray-600 mt-1">মোট ছাত্র</div>
+              <div class="text-base font-bold text-gray-800 mt-0.5">সপ্তম শ্রেণী</div>
+            </div>
+
+            <div
+              class="flex flex-col items-center justify-center p-6 w-36 h-36 md:w-44 md:h-44 rounded-full border-2 border-gray-200 shadow-md text-center bg-white hover:border-green-600 transition-all duration-300 hover:shadow-lg">
+              <div class="text-4xl md:text-5xl font-extrabold text-green-600 counter" data-target="109">0</div>
+              <div class="text-sm text-gray-600 mt-1">মোট ছাত্র</div>
+              <div class="text-base font-bold text-gray-800 mt-0.5">ষষ্ঠ শ্রেণী</div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ends here -->
+
+    <section>
+      <div class="max-w-7xl mx-auto px-4 py-16">
+
+        <!-- Section Header -->
+        <div class="flex items-center flex-wrap mb-10">
+          <h2 class="text-xl sm:text-2xl md:text-3xl font-extrabold text-gray-800 mr-4">
+            সেরা ছাত্র/ছাত্রী
+          </h2>
+
+          <span class="hidden sm:flex flex-grow h-[1px] bg-green-600 mr-4 rounded-full"></span>
+
+          <!-- Navigation Buttons -->
+          <div class="flex space-x-3 mt-4 sm:mt-0">
+            <button
+              class="swiper-button-prev-sida p-2 rounded-full bg-white hover:bg-gray-100 shadow-lg text-green-700 transition">
+              <span class="sr-only">Previous</span>
+              <i class="fas fa-arrow-left text-xl"></i>
+            </button>
+            <button
+              class="swiper-button-next-sid p-2 rounded-full bg-white hover:bg-gray-100 shadow-lg text-green-700 transition">
+              <span class="sr-only">Next</span>
+              <i class="fas fa-arrow-right text-xl"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Swiper Slider -->
+        <div class="swiper topStudentsSwiper">
+          <div class="swiper-wrapper">
+
+            <!-- Slide 1 -->
+            <div class="swiper-slide p-3">
+              <div
+                class="bg-white p-6 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 text-center border-t-4 border-green-600 h-full transform hover:scale-105">
+                <div class="w-full h-40 mx-auto mb-4 overflow-hidden rounded-lg">
+                  <img src="images/img-2 (4).png" alt="Annual Sports Day"
+                    class="w-full h-full object-cover rounded-lg shadow-md hover:scale-105 transition-transform duration-500" />
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-1">বার্ষিক ক্রীড়া প্রতিযোগিতা</h3>
+                <p class="text-base text-green-600 font-medium mb-3">ছবি গ্যালারী (Photo Album)</p>
+                <p class="text-sm text-gray-600 mt-2"><span class="font-semibold">তারিখ:</span> ১০ মার্চ, ২০২৪</p>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="swiper-slide p-3">
+              <div
+                class="bg-white p-6 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 text-center border-t-4 border-green-600 h-full transform hover:scale-105">
+                <div class="w-full h-40 mx-auto mb-4 overflow-hidden rounded-lg">
+                  <img src="images/img-3 (3).png" alt="Science Fair"
+                    class="w-full h-full object-cover rounded-lg shadow-md hover:scale-105 transition-transform duration-500" />
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-1">বিজ্ঞান মেলা</h3>
+                <p class="text-base text-green-600 font-medium mb-3">ভিডিও গ্যালারী (Video Album)</p>
+                <p class="text-sm text-gray-600 mt-2"><span class="font-semibold">সময়:</span> অক্টোবর, ২০২২</p>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="swiper-slide p-3">
+              <div
+                class="bg-white p-6 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 text-center border-t-4 border-green-600 h-full transform hover:scale-105">
+                <div class="w-full h-40 mx-auto mb-4 overflow-hidden rounded-lg">
+                  <img src="images/img-4 (2).png" alt="Cultural Program"
+                    class="w-full h-full object-cover rounded-lg shadow-md hover:scale-105 transition-transform duration-500" />
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-1">সাংস্কৃতিক অনুষ্ঠান</h3>
+                <p class="text-base text-green-600 font-medium mb-3">ছবি গ্যালারী (Photo Album)</p>
+                <p class="text-sm text-gray-600 mt-2"><span class="font-semibold">সময়:</span> ডিসেম্বর, ২০১৯</p>
+              </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="swiper-slide p-3">
+              <div
+                class="bg-white p-6 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 text-center border-t-4 border-green-600 h-full transform hover:scale-105">
+                <div class="w-full h-40 mx-auto mb-4 overflow-hidden rounded-lg">
+                  <img src="images/img-4.png" alt="Victory Day"
+                    class="w-full h-full object-cover rounded-lg shadow-md hover:scale-105 transition-transform duration-500" />
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-1">বিজয় দিবস উদযাপন</h3>
+                <p class="text-base text-green-600 font-medium mb-3">ভিডিও গ্যালারী (Video Album)</p>
+                <p class="text-sm text-gray-600 mt-2"><span class="font-semibold">সময়:</span> ডিসেম্বর, ২০২১</p>
+              </div>
+            </div>
+            <div class="swiper-slide p-3">
+              <div
+                class="bg-white p-6 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 text-center border-t-4 border-green-600 h-full transform hover:scale-105">
+                <div class="w-full h-40 mx-auto mb-4 overflow-hidden rounded-lg">
+                  <img src="images/img-4.png" alt="Victory Day"
+                    class="w-full h-full object-cover rounded-lg shadow-md hover:scale-105 transition-transform duration-500" />
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-1">বিজয় দিবস উদযাপন</h3>
+                <p class="text-base text-green-600 font-medium mb-3">ভিডিও গ্যালারী (Video Album)</p>
+                <p class="text-sm text-gray-600 mt-2"><span class="font-semibold">সময়:</span> ডিসেম্বর, ২০২১</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- View More Button -->
+        <div class="text-center mt-12">
+          <a href="#"
+            class="inline-flex items-center bg-green-600 text-white font-semibold py-2 px-6 rounded transition duration-300 hover:bg-green-700 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">
+            আরো দেখুন
+            <span class="ml-3 text-xl">→</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+    <!-- ends here -->
+
+
+    <section id="news-blog" class="py-12 lg:py-16 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Section Header -->
+        <header class="text-left mb-8">
+          <h2 class="text-2xl md:text-3xl font-normal text-gray-900 border-b border-gray-300 pb-2 inline-block">
+            সংবাদ/ব্লগ
+          </h2>
+        </header>
+
+        <!-- Blog Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+          <!-- Blog Card 1 -->
+          <div class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+            <a href="#" aria-label="ভালো রেজাল্ট করার জন্য প্রস্তুতি নেওয়ার টিপস পড়ুন">
+              <img src="images/img-1 (5).png" alt="ক্লাসরুমে অধ্যয়নরত একজন শিক্ষার্থী"
+                class="w-full h-56 object-cover rounded-t-lg">
+            </a>
+            <div class="p-4">
+              <div class="text-sm text-gray-700 mb-2 flex justify-between">
+                <span class="mr-4">Post by: <span class="font-medium text-gray-900">Admin</span></span>
+                <span>Date: <span class="font-medium text-gray-900">15 Sep, 2023</span></span>
+              </div>
+              <h3 class="text-lg font-bold my-6 text-gray-900 leading-snug">
+                <a href="#" class="hover:text-green-600 transition duration-150">
+                  যেভাবে ভালো রেজাল্ট করার জন্য প্রস্তুতি নিবেন!
+                </a>
+              </h3>
+              <a href="#"
+                class="inline-flex items-center text-green-600 hover:text-green-700 transition duration-150 group text-base font-normal"
+                aria-label="ভালো রেজাল্ট করার জন্য প্রস্তুতি নেওয়ার টিপস সম্পূর্ণ পড়ুন">
+                আরো দেখুন
+                <i
+                  class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform duration-150 text-sm"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Blog Card 2 -->
+          <div class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+            <a href="#" aria-label="বিজ্ঞানের রহস্য এবং বৈচিত্র্য নিয়ে ব্লগ পড়ুন">
+              <img src="images/img-2 (5).png" alt="যার থেকে একটি গাছ বের হচ্ছে, এমন একটি আলোকিত বাল্ব"
+                class="w-full h-56 object-cover rounded-t-lg">
+            </a>
+            <div class="p-4">
+              <div class="text-sm text-gray-700 mb-2 flex justify-between">
+                <span class="mr-4">Post by: <span class="font-medium text-gray-900">Admin</span></span>
+                <span>Date: <span class="font-medium text-gray-900">15 Sep, 2023</span></span>
+              </div>
+              <h3 class="text-lg font-bold my-6 text-gray-900 leading-snug">
+                <a href="#" class="hover:text-green-600 transition duration-150">
+                  বিজ্ঞানের সকল রহস্য এবং বৈচিত্র্য
+                </a>
+              </h3>
+              <a href="#"
+                class="inline-flex items-center text-green-600 hover:text-green-700 transition duration-150 group text-base font-normal"
+                aria-label="বিজ্ঞানের রহস্য এবং বৈচিত্র্য নিয়ে সম্পূর্ণ ব্লগ পড়ুন">
+                আরো দেখুন
+                <i
+                  class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform duration-150 text-sm"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Blog Card 3 -->
+          <div class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+            <a href="#" aria-label="কলেজে ভর্তির পূর্বে প্রয়োজনীয় বৈশিষ্ট্য সম্পর্কে জানুন">
+              <img src="images/img-3 (4).png" alt="খোলা দরজার দিকে হেঁটে যাওয়া শিক্ষার্থীরা"
+                class="w-full h-56 object-cover rounded-t-lg">
+            </a>
+            <div class="p-4">
+              <div class="text-sm text-gray-700 mb-2 flex justify-between">
+                <span class="mr-4">Post by: <span class="font-medium text-gray-900">Admin</span></span>
+                <span>Date: <span class="font-medium text-gray-900">15 Sep, 2023</span></span>
+              </div>
+              <h3 class="text-lg font-bold my-6 text-gray-900 leading-snug">
+                <a href="#" class="hover:text-green-600 transition duration-150">
+                  কলেজে ভর্তি হওয়ার পূর্বে যেসকল বৈশিষ্ট্য তোমার থাকা উচিত!
+                </a>
+              </h3>
+              <a href="#"
+                class="inline-flex items-center text-green-600 hover:text-green-700 transition duration-150 group text-base font-normal"
+                aria-label="কলেজে ভর্তির পূর্বে প্রয়োজনীয় বৈশিষ্ট্য সম্পর্কে সম্পূর্ণ ব্লগ পড়ুন">
+                আরো দেখুন
+                <i
+                  class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform duration-150 text-sm"></i>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- All Blogs Button -->
+        <div class="flex justify-center mt-10 md:mt-12">
+          <a href="#"
+            class="inline-flex items-center text-green-600 border border-green-600 px-6 py-2 rounded hover:bg-green-50 transition duration-300 font-normal">
+            সকল ব্লগ
+            <i class="fas fa-arrow-right ml-2"></i>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+
+
+
+    <!-- footer section start here-->
+
+    <footer class="bg-gray-900 text-white">
+      <div class="container mx-auto px-4 md:px-8 pt-12 md:pt-16 pb-8 md:pb-12">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
+
+          <!-- অন্যান্য লিঙ্ক -->
+          <div>
+            <h4 class="text-xl font-bold mb-6 pb-2 border-b-2 border-green-500 inline-block text-gray-200">
+              অন্যান্য লিঙ্ক
+            </h4>
+            <ul class="space-y-3">
+              <li>
+                <a href="#"
+                  class="flex items-center text-gray-400 hover:text-green-400 transition duration-200 text-sm">
+                  <i class="fa-solid fa-link text-green-500 mr-3 text-base"></i>
+                  ড. মো. মোখলেছুর রহমান
+                </a>
+              </li>
+              <li>
+                <a href="#"
+                  class="flex items-center text-gray-400 hover:text-green-400 transition duration-200 text-sm">
+                  <i class="fa-solid fa-link text-green-500 mr-3 text-base"></i>
+                  শিক্ষা (শিক্ষা মন্ত্রণালয়)
+                </a>
+              </li>
+              <li>
+                <a href="#"
+                  class="flex items-center text-gray-400 hover:text-green-400 transition duration-200 text-sm">
+                  <i class="fa-solid fa-link text-green-500 mr-3 text-base"></i>
+                  ই-বুক
+                </a>
+              </li>
+              <li>
+                <a href="#"
+                  class="flex items-center text-gray-400 hover:text-green-400 transition duration-200 text-sm">
+                  <i class="fa-solid fa-link text-green-500 mr-3 text-base"></i>
+                  শিক্ষা মন্ত্রণালয়
+                </a>
+              </li>
+              <li>
+                <a href="#"
+                  class="flex items-center text-gray-400 hover:text-green-400 transition duration-200 text-sm">
+                  <i class="fa-solid fa-link text-green-500 mr-3 text-base"></i>
+                  সামাজিক ও জীবনমান শিক্ষা অধিদপ্তর
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- গুরুত্বপূর্ণ লিঙ্ক -->
+          <div>
+            <h4 class="text-xl font-bold mb-6 pb-2 border-b-2 border-green-500 inline-block text-gray-200">
+              গুরুত্বপূর্ণ লিঙ্ক
+            </h4>
+            <ul class="space-y-3">
+              <li><a href="#" class="text-gray-400 hover:text-green-400 transition duration-200 text-sm">যোগাযোগ</a>
+              </li>
+              <li><a href="#" class="text-gray-400 hover:text-green-400 transition duration-200 text-sm">প্রতিষ্ঠান
+                  পরিচিতি</a></li>
+              <li><a href="#" class="text-gray-400 hover:text-green-400 transition duration-200 text-sm">রেজিস্ট্রেশন
+                  পদ্ধতি</a></li>
+              <li><a href="#" class="text-gray-400 hover:text-green-400 transition duration-200 text-sm">সকল
+                  শিক্ষক/শিক্ষিকা বৃন্দ</a></li>
+              <li><a href="#" class="text-gray-400 hover:text-green-400 transition duration-200 text-sm">বোর্ড পরীক্ষার
+                  ফলাফল</a></li>
+            </ul>
+          </div>
+
+          <!-- যোগাযোগ -->
+          <div>
+            <h4 class="text-xl font-bold mb-6 pb-2 border-b-2 border-green-500 inline-block text-gray-200">
+              যোগাযোগ
+            </h4>
+            <div class="space-y-4 text-gray-300">
+              <div class="flex items-start">
+                <i class="fa-solid fa-location-dot text-green-400 mt-1 mr-4 text-xl"></i>
+                <div class="text-sm">
+                  <p>Flat #B4, House No: 71, Road: 27,</p>
+                  <p>Gulshan-1, Dhaka 1212</p>
+                </div>
+              </div>
+              <div class="flex items-start">
+                <i class="fa-solid fa-phone-alt text-green-400 mt-1 mr-4 text-xl"></i>
+                <div class="text-sm">
+                  <p>+880 1234 567890</p>
+                  <p>+880 1234 567890</p>
+                </div>
+              </div>
+              <div class="flex items-start">
+                <i class="fa-solid fa-envelope text-green-400 mt-1 mr-4 text-xl"></i>
+                <div class="text-sm">
+                  <p>info@xyzschool.com</p>
+                  <p>hello@xyzschool.com</p>
+                </div>
+              </div>
+              <div class="flex items-start pt-2">
+                <i class="fa-solid fa-info-circle text-green-400 mt-1 mr-4 text-xl"></i>
+                <div class="text-sm">
+                  <p><span class="font-bold text-white">EIIN no:</span> 121314</p>
+                  <p><span class="font-bold text-white">School code:</span> 12345678</p>
+                  <p><span class="font-bold text-white">Reg. no:</span> 123456789012</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- নীচের অংশ -->
+      <div class="bg-gray-800 py-6">
+        <div class="container mx-auto px-4 md:px-8 flex flex-col md:flex-row justify-between items-center text-sm">
+
+          <div class="text-gray-400 text-center md:text-left order-2 md:order-1 mt-4 md:mt-0">
+            <p>&copy; 2023 XYZ School & College. All rights reserved.</p>
+            <p class="mt-1">
+              Design & Developed by:
+              <a href="#" class="text-green-500 hover:text-green-400 transition duration-200">GetUp Limited</a>
+            </p>
+          </div>
+
+          <div class="flex items-center space-x-3 order-1 md:order-2">
+            <span class="text-gray-400 mr-2">Connect us:</span>
+            <a href="#"
+              class="text-gray-300 hover:text-green-400 transition-colors duration-200 bg-green-600 w-8 h-8 flex items-center justify-center rounded-full">
+              <i class="fa-brands fa-facebook-f text-sm"></i>
+            </a>
+            <a href="#"
+              class="text-gray-300 hover:text-green-400 transition-colors duration-200 bg-green-500 w-8 h-8 flex items-center justify-center rounded-full">
+              <i class="fa-brands fa-twitter text-sm"></i>
+            </a>
+            <a href="#"
+              class="text-gray-300 hover:text-green-400 transition-colors duration-200 bg-green-700 w-8 h-8 flex items-center justify-center rounded-full">
+              <i class="fa-brands fa-linkedin-in text-sm"></i>
+            </a>
+            <a href="#"
+              class="text-gray-300 hover:text-green-400 transition-colors duration-200 bg-green-500 w-8 h-8 flex items-center justify-center rounded-full">
+              <i class="fa-brands fa-whatsapp text-sm"></i>
+            </a>
+            <a href="#"
+              class="text-gray-300 hover:text-green-400 transition-colors duration-200 bg-green-600 w-8 h-8 flex items-center justify-center rounded-full">
+              <i class="fa-brands fa-youtube text-sm"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Back to Top -->
+      <a href="#top"
+        class="back-to-top fixed bottom-4 right-4 md:bottom-8 md:right-8 w-10 h-10 flex items-center justify-center rounded-full shadow-lg text-white hover:bg-green-700 transition duration-200"
+        aria-label="Back to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+      </a>
+    </footer>
+
+    <!-- footer section start ends-->
+
+    <script src="./cdnlink/swiper-bundle.min.js">
+    </script>
+    <script src="index.js"></script>
+</body>
+
+</html>
